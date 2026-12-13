@@ -91,11 +91,5 @@ uv run langgraph dev --allow-blocking
 
 ---
 
-## About PK Digital Agency
-
-**PK Digital Agency** engineers production-ready AI Agents, Cloud & DevOps Automation, and Performance Marketing systems.
-
-- **Website:** [https://pkdigitalagency.com/](https://pkdigitalagency.com/)
-- **Book a Discovery Call:** [Schedule via Google Meet](https://calendar.app.google/ZYN33EixnpmMAxQQ7)
-- **GitHub:** [github.com/pk-digital-agency](https://github.com/pk-digital-agency)
-- **Contact:** prateek.kulkarni@pkdigitalagency.com | +91 6360718913
+Author
+Prateek Kulkarni
