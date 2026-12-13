@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "swe_team": "./team.py:graph"
+  },
+  "env": ".env"
+}
